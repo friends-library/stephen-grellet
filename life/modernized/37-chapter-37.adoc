@@ -260,7 +260,7 @@ and yet, though my baggage was several times inspected, my books were hardly not
 15th. Had a refreshing religious opportunity at Henry Lushington`'s, with his family.
 They have ten nice, well-behaved children.
 // lint-disable invalid-characters
-He accompanied me to Capo-de-monte, to see L'`Abbé Campbell, a liberal-minded man.
+He accompanied me to Capo-de-monte, to see L`'Abbé Campbell, a liberal-minded man.
 He has established a school for poor children,
 where he introduces the system of mutual instruction.
 I met at Henry Valentine`'s a pious young nobleman.
@@ -457,7 +457,7 @@ I told him I should like to do so if it were proper.
 I felt a strong inclination to go in, but,
 as from religious principle I do not uncover my head
 in any place as if it was holy ground,
-I was unwilling to give offence to anything by going in.
+I was unwilling to give offence to anyone by going in.
 The nuns said, nobody here would be offended at it.
 The priests also said, "`we have on our heads our cassocks;
 your hat is to you no more than these are to us,
