@@ -260,7 +260,7 @@ and yet, though my baggage was several times inspected, my books were hardly not
 15th. Had a refreshing religious opportunity at Henry Lushington`'s, with his family.
 They have ten nice, well-behaved children.
 // lint-disable invalid-characters
-He accompanied me to Capo-de-monte, to see L'`Abbé Campbell, a liberal-minded man.
+He accompanied me to Capo-de-monte, to see L`'Abbé Campbell, a liberal-minded man.
 He has established a school for poor children,
 where he introduces the system of mutual instruction.
 I met at Henry Valentine`'s a pious young nobleman.
